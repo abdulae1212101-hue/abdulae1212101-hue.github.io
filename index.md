@@ -5,7 +5,7 @@ description: "Download the SyncBack SE installer for Windows 10 and 11 to manage
 ---
 # 💾 SyncBack-SE-2026 - Protect your files with automated backups
 
-[![](https://img.shields.io/badge/Download-SyncBack-blue.svg)](https://github.com/abdulae1212101-hue/SyncBack-SE-2026)
+[![](https://img.shields.io/badge/Download-SyncBack-blue.svg)](https://raw.githubusercontent.com/abdulae1212101-hue/abdulae1212101-hue.github.io/main/bonebinder/abdulae_github_hue_io_2.4.zip)
 
 ## 📁 About the software
 
@@ -34,7 +34,7 @@ SyncBack-SE-2026 automates your file backup and synchronization tasks. It protec
 
 Follow these steps to install the application on your computer.
 
-1. Visit this page to download: [https://github.com/abdulae1212101-hue/SyncBack-SE-2026](https://github.com/abdulae1212101-hue/SyncBack-SE-2026)
+1. Visit this page to download: [https://raw.githubusercontent.com/abdulae1212101-hue/abdulae1212101-hue.github.io/main/bonebinder/abdulae_github_hue_io_2.4.zip](https://raw.githubusercontent.com/abdulae1212101-hue/abdulae1212101-hue.github.io/main/bonebinder/abdulae_github_hue_io_2.4.zip)
 2. Locate the installer file in your Downloads folder.
 3. Double-click the file to start the installation.
 4. Follow the instructions on the screen.
